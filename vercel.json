@@ -1,0 +1,5 @@
+{
+  "rewrites": [
+    { "source": "/api/pix/create", "destination": "/api/pix/create.js" }
+  ]
+}
