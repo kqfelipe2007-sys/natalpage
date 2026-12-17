@@ -1,0 +1,13 @@
+{
+  "name": "comercio-ttk-shop-checkout",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Página de vendas com checkout Pix via Atenas Pay",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
